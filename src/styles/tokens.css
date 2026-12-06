@@ -1,0 +1,18 @@
+:root {
+  --ink: #1E1B2E;
+  --cream: #FFF6E0;
+  --red: #FF5A47;
+  --yellow: #FFD23F;
+  --blue: #5CC8FF;
+  --mint: #7BE0B0;
+  --pink: #FF9ECF;
+  --white: #FFFFFF;
+  --muted: #777777;
+  --stroke: 3px solid var(--ink);
+  --radius-card: 16px;
+  --radius-button: 14px;
+  --radius-row: 12px;
+  --shadow: 4px 4px 0 var(--ink);
+  --font-display: 'Fredoka', sans-serif;
+  --font-body: 'Nunito', sans-serif;
+}
